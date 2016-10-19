@@ -19,7 +19,7 @@ Aspirante puede ingresar y crear su perfil con características:
 * Estudios realizados
 * Experiencia previa
 
-Funciones del grupos
+### Funciones de los miembros del grupo
 HTML + CSS (Carlos)
 Definir estructura para funcionalidad
 Pantalla dividida (Empresas vs Vendedores)
