@@ -1,4 +1,5 @@
-Portal de empleos únicamente para vendedores especializados en ciertos segmentos. Area de Empresas y de Vendedores
+Portal de empleos únicamente para vendedores especializados en ciertos segmentos.  
+Area de Empresas y de Vendedores
 
 ## EMPRESAS
 Listado de ofertas para vendedores por empresa (3 categorías inicialmente)
