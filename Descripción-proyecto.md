@@ -11,6 +11,8 @@ Agregar empleo nuevo con las siguientas características:
 
 Visualizar listado de ofertas
 
+***
+
 ## VENDEDORES
 Listado de perfiles de vendedores
 Aspirante puede ingresar y crear su perfil con características:
@@ -19,10 +21,12 @@ Aspirante puede ingresar y crear su perfil con características:
 * Estudios realizados
 * Experiencia previa
 
+***
+
 ### Funciones de los miembros del grupo
-HTML + CSS (Carlos)
-Definir estructura para funcionalidad
-Pantalla dividida (Empresas vs Vendedores)
-Listado de Ofertas vs Listado de Vendedores
+HTML + CSS (Carlos)  
+Definir estructura para funcionalidad  
+Pantalla dividida (Empresas vs Vendedores)  
+Listado de Ofertas vs Listado de Vendedores  
 
 JS (Fabian J)
